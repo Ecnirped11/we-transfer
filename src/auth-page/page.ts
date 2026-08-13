@@ -63,7 +63,7 @@ const style = document.createElement('style')
          line-height: 1.5rem;
       }
       .log-title {
-         font-size: 1.5rem; font-weight: 600;
+         font-size: 1.5rem; font-weight: 600; 
       }
       .title-frame div p {
          font-size: 1rem; font-weight: 500;
@@ -75,7 +75,11 @@ const style = document.createElement('style')
          display: flex; flex-direction: column; gap: 0.5rem;
       }
       .input-group input{ 
-         padding: 1rem; border: 0.8px solid grey; background-color: transparent; font-size: 1rem; outline: none; border-radius: 10px;
+         padding: 1rem; border: 0.8px solid grey; background-color: transparent; font-size: 1rem; outline: none; border-radius: 10px; color: black;
+         border: 1px solid #c4c4c4 ;
+      }
+      .input-group label {
+         font-weight: 500;
       }
       .options{
          display:flex;
@@ -92,6 +96,7 @@ const style = document.createElement('style')
 
          color:#cfd7e6;
       }
+
 
       .options a,
       .footer a{
