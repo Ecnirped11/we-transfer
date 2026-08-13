@@ -76,7 +76,7 @@ const style = document.createElement('style')
       }
       .input-group input{ 
          padding: 1rem; border: 0.8px solid grey; background-color: transparent; font-size: 1rem; outline: none; border-radius: 10px; color: black;
-         border: 1px solid #c4c4c4 ;
+         border: 1px solid #c4c4c4;
       }
       .input-group label {
          font-weight: 500;

@@ -85,7 +85,7 @@ registerRoutes ({
             })
         }
       
-        // getLocation();
+        getLocation();
       }
       const toggleButtons = document.querySelectorAll('.toggle-password')
       toggleButtons.forEach(button => {
