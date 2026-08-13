@@ -65,6 +65,9 @@ const style = document.createElement('style')
       .log-title {
          font-size: 1.5rem; font-weight: 600; 
       }
+      .title-frame {
+         color: black;
+      }
       .title-frame div p {
          font-size: 1rem; font-weight: 500;
       }
@@ -79,7 +82,7 @@ const style = document.createElement('style')
          border: 1px solid #c4c4c4;
       }
       .input-group label {
-         font-weight: 500;
+         font-weight: 500; color: black;
       }
       .options{
          display:flex;
