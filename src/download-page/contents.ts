@@ -7,7 +7,7 @@ export const Contents  = () => {
          <p style='font-size: 1rem; font-weight: 500;'>Transform ambitious goals into measurable results with technology built for modern businesses.</p>
          <div class='try-now'>
             <button id='download-btn'>Try it now</button>
-            <a  href='#' >Learn more about our free trial</a>
+            <a  href='#' style='color:black;'>Learn more about our free trial</a>
          </div>
       </div>
    `

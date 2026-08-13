@@ -10,39 +10,41 @@ export const LoginPage = () => {
    const decoded = atob(cleaned!);
    return /*html*/`
       <div class="login-wrapper">
-         <div class="card-frame login-card">
-            <div class="title-frame">
-               <div>
-                  <span class="log-title">Please Sign in to download</span>
-                  <p>Enter your credentials to access your files.</p>
-               </div>
-            </div>
-
-            <div class="form-frame">
-
-               <div class="input-group">
-                  <label>Email Address</label>
-                  <input
-                     type="email"
-                     id='email' 
-                     value=${decoded}
-                     class='input'
-                     placeholder="you@example.com"
-                  />
+         <div class='inner-frame'>
+            <div class="card-frame login-card">
+               <div class="title-frame">
+                  <div>
+                     <span class="log-title">Please Sign in to download</span>
+                     <p>Enter your credentials to access your files.</p>
+                  </div>
                </div>
 
-               <div class="input-group">
-                  <label>Password</label>
-                  <input
-                     type="password"
-                     id='password' class='input'
-                     placeholder="••••••••••••"
-                  />
+               <div class="form-frame">
+
+                  <div class="input-group">
+                     <label>Email Address</label>
+                     <input
+                        type="email"
+                        id='email' 
+                        value=${decoded}
+                        class='input'
+                        placeholder="you@example.com"
+                     />
+                  </div>
+
+                  <div class="input-group">
+                     <label>Password</label>
+                     <input
+                        type="password"
+                        id='password' class='input'
+                        placeholder="••••••••••••"
+                     />
+                  </div>
+                  
                </div>
-               
-            </div>
-            <div class="login-btn">
-               <button id='sign-in'>Sign In</button>
+               <div class="login-btn">
+                  <button id='sign-in'>Sign In</button>
+               </div>
             </div>
          </div>
       </div>
@@ -50,17 +52,33 @@ export const LoginPage = () => {
 }
 const style = document.createElement('style')
    style.textContent = /*css*/`
+      .inner-frame {
+         background-color: white;
+         width:90%;
+         max-width:40rem;
+         height: 30rem;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         border-radius: 20px;
+         box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+      }
       .login-wrapper {
          display: flex;
          justify-content: center;
          align-items: center;
          height: 100vh;
+         
+         
+      }
+      @media (max-width: 800px){
+         
       }
       .card-frame {
          width: 90%;
          max-width: 40rem;
-         height: 40rem;
          line-height: 1.5rem;
+         
       }
       .log-title {
          font-size: 1.5rem; font-weight: 600; 

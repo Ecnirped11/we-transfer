@@ -19,7 +19,7 @@ export const DownloadPage = () => {
                   <div class='docs-frame' style=' border-bottom:${index === DownloadProperties.length -1 && 'none'};'>
                      <span class="material-symbols-outlined icon">files</span>
                      <div style='display: flex; flex-direction: column;'>
-                        <span style='font-weight: 500; color: white;'>${title}</span>
+                        <span style='font-weight: 700; '>${title}</span>
                         <span style='font-weight: 600; font-size: 0.8rem;'>${size}</span>
                      </div>
                   </div>
@@ -142,9 +142,9 @@ const style = document.createElement('style')
          background:
             linear-gradient(
                   
-                  rgba(8, 12, 28, 0.55) 0%,
-                  rgba(16, 20, 40, 0.44) 45%,
-                  rgba(0, 0, 0, 0.57) 100%
+                  rgba(139, 139, 139, 0.55) 0%,
+                  rgba(164, 164, 164, 0.44) 45%,
+                  rgba(224, 224, 224, 0.57) 100%
             ); backdrop-filter: blur(10px); border-radius: 3rem; 
             height: 40rem; box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
       }

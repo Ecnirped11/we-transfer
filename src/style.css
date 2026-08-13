@@ -34,7 +34,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
+    --text: #2c2c2c;
     --text-h: #f3f4f6;
     --bg: #ebebeb;
     --border: #2e303a;
@@ -70,7 +70,7 @@ body {
             rgba(16, 20, 40, 0.25) 45%,
             rgba(0, 0, 0, 0.15) 100%
         ),
-        url("./assets/background.png");
+        url("./assets/phat.jpg");
 
     background-size: cover;
     background-position: center;

